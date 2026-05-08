@@ -1,0 +1,13 @@
+customtkinter
+openai
+faster-whisper
+sounddevice
+soundfile
+pyaudio
+numpy
+nltk
+fpdf
+python-docx
+scikit-learn
+sentence-transformers
+transformers
